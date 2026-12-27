@@ -13,7 +13,7 @@ DOSSIER_DATA = Path(__file__).parent.parent / "data"
 COULEURS = {"Positif": "#2e9e5b", "Négatif": "#d64545"}
 
 # Client SageMaker. Sur l'EC2, boto3 utilise le rôle IAM de l'instance (aucune clé à écrire).
-runtime = boto3.client("sagemaker-runtime", region_name="eu-west-3")
+runtime = boto3.client("sagemaker-runtime", region_name="eu-north-1")
 
 
 def charger(nom_fichier):
