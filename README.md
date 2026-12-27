@@ -56,3 +56,16 @@ L'application est disponible sur http://localhost:8501.
 ## 📝 Remarque
 
 Les données de l'hôtel (`data.json`) sont **fictives** et servent uniquement à la démonstration.
+
+## Mon travail (atelier Orange Digital Center)
+
+Base du code : projet d'atelier de mohamedcoder07. Mes ajouts :
+- Conteneurisation avec Docker et déploiement sur Amazon EC2
+- Endpoint SageMaker serverless pour l'analyse de sentiment des avis
+- Accès par rôle IAM de l'instance, sans clé dans le code
+- Résolution de problèmes de régions, de permissions et de réseau
+
+## Architecture
+
+Client -> EC2 (Docker + Streamlit) -> Groq (agent de réservation)
+                                   -> SageMaker (analyse de sentiment)
